@@ -1,0 +1,5 @@
+I need to build a simple Python chatbot using the Gemini API for a class assignment, and I need it done quickly. I'm more used to C++ and Java, so please keep the Python code super simple and easy for me to explain to my teacher.
+
+Could you write a short script using the new google-genai library and the gemini-3.5-flash model? I just want it to run in the terminal with a loop that lets me chat, and stops when I type 'quit'. 
+
+Also, I'm using VS Code on Windows with the standard Command Prompt (CMD), so please tell me the exact command to set up my API key there before running the file.
